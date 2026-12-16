@@ -57,9 +57,10 @@ def render_pillow_plate(out_png: Path, width: int, height: int, st: dict, shot: 
     draw = ImageDraw.Draw(img)
 
     pad_x = int(width * 0.08)
-    pad_y = int(height * 0.14)
+    pad_top = int(height * 0.12)
+    pad_bottom = int(height * 0.23)
     draw.rounded_rectangle(
-        [pad_x, pad_y, width - pad_x, height - pad_y],
+        [pad_x, pad_top, width - pad_x, height - pad_bottom],
         radius=20,
         fill=st["surface"],
         outline=st["accent"],
@@ -87,11 +88,11 @@ def render_pillow_plate(out_png: Path, width: int, height: int, st: dict, shot: 
     headline = str(shot.get("headline", ""))
     subtitle = str(shot.get("subtitle", ""))
 
-    draw.text((pad_x + 48, pad_y + 44), kicker, fill=st["accent"], font=font_sub)
-    draw.rectangle([pad_x + 48, pad_y + 92, pad_x + 210, pad_y + 98], fill=st["accent2"])
+    draw.text((pad_x + 48, pad_top + 44), kicker, fill=st["accent"], font=font_sub)
+    draw.rectangle([pad_x + 48, pad_top + 92, pad_x + 210, pad_top + 98], fill=st["accent2"])
 
     wrap_w = 34 if width >= height else 24
-    y_cursor = pad_y + 132
+    y_cursor = pad_top + 132
     for line in textwrap.wrap(headline, width=wrap_w)[:4]:
         draw.text((pad_x + 48, y_cursor), line, fill=st["ink"], font=font_title)
         y_cursor += 68
