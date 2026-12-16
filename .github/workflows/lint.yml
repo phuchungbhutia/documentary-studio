@@ -1,0 +1,71 @@
+name: Lint & Smoke Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint-and-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install system ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install Pillow numpy scipy
+
+      - name: Compile Python scripts & validate JSON presets
+        run: |
+          python -m py_compile scripts/*.py
+          python -c "import json; d=json.load(open('styles/presets.json')); assert len(d) >= 14, len(d); print('Styles:', len(d))"
+          python -c "import json; json.load(open('templates/hyperframes-scene/hyperframes.json'))"
+
+      - name: Validate prompt & pipeline smoke build (offline Pillow + FFmpeg)
+        run: |
+          python - << 'EOF'
+          import math, struct, tempfile, wave
+          from pathlib import Path
+          import subprocess, sys
+
+          with tempfile.TemporaryDirectory() as td:
+              proj = Path(td) / "smoke-ci"
+              subprocess.run([sys.executable, "scripts/init_project.py", str(proj), "--topic", "The Watchmaker Who Saved Ships", "--style", "atlas"], check=True)
+              spoken = proj / "script_spoken.txt"
+              spoken.write_text(
+                  "Three hundred years ago, ships got lost far from land.\n"
+                  "A quiet carpenter built a clock that stayed right at sea.\n",
+                  encoding="utf-8",
+              )
+              subprocess.run([sys.executable, "scripts/validate_script.py", str(spoken)], check=True)
+
+              wav = proj / "ci_tone.wav"
+              sr = 48000
+              with wave.open(str(wav), "wb") as wf:
+                  wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(sr)
+                  frames = b"".join(struct.pack("<h", int(8000 * math.sin(2 * math.pi * 220 * i / sr))) for i in range(sr * 4))
+                  wf.writeframes(frames)
+
+              subprocess.run([sys.executable, "scripts/voice_and_sync.py", str(proj), "--input", str(wav), "--skip-whisper"], check=True)
+              subprocess.run([sys.executable, "scripts/sound_and_sfx.py", str(proj)], check=True)
+              subprocess.run([sys.executable, "scripts/render_plates.py", str(proj), "--fallback-pillow"], check=True)
+              subprocess.run([sys.executable, "scripts/assemble.py", str(proj), "--captions"], check=True)
+              subprocess.run([sys.executable, "scripts/qa_verify.py", str(proj)], check=True)
+              pack = (proj / "publish-the-watchmaker-who-saved-ships.md").read_text(encoding="utf-8")
+              assert "## YouTube" in pack and "## Facebook" in pack and "## Instagram" in pack
+              print("CI smoke passed cleanly.")
+          EOF

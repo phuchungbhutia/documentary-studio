@@ -1,0 +1,296 @@
+{
+  "crime-story": {
+    "label": "Crime Story (Noir Case File)",
+    "aspect_default": "16:9",
+    "bg": "#0F1115",
+    "surface": "#1B1E26",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AB",
+    "accent": "#C93B32",
+    "accent2": "#E0A458",
+    "title_font": "Georgia",
+    "body_font": "Courier New",
+    "caption_style": "clean_bold_bottom",
+    "bed_mood": "dark",
+    "bpm": 82,
+    "earshot_sfx": [
+      {"name": "sfx_shutter", "want": "a vintage camera shutter click"},
+      {"name": "sfx_thud", "want": "a soft low thump"},
+      {"name": "sfx_paper", "want": "a paper file sliding on a desk"}
+    ],
+    "prompt_suffix": "moody 1980s investigative crime documentary realism, low-key tungsten lamp light, deep shadows, subtle 35mm film grain, no text overlays, no watermarks"
+  },
+  "explainer": {
+    "label": "Modern Visual Explainer",
+    "aspect_default": "16:9",
+    "bg": "#111622",
+    "surface": "#1C2436",
+    "ink": "#FFFFFF",
+    "muted": "#9FB0CC",
+    "accent": "#38BDF8",
+    "accent2": "#FBBF24",
+    "title_font": "Bahnschrift",
+    "body_font": "Segoe UI",
+    "caption_style": "highlight_pill",
+    "bed_mood": "curious",
+    "bpm": 104,
+    "earshot_sfx": [
+      {"name": "sfx_swoosh", "want": "a clean soft air swoosh"},
+      {"name": "sfx_pop", "want": "a soft rounded pop"},
+      {"name": "sfx_click", "want": "a crisp wooden click"}
+    ],
+    "prompt_suffix": "clean editorial documentary visual, crisp studio lighting, uncluttered background, sharp focal subject, high visual clarity, no text overlays, no watermarks"
+  },
+  "2d": {
+    "label": "2D Vector & Parallax Cutouts",
+    "aspect_default": "16:9",
+    "bg": "#F4EFE6",
+    "surface": "#FFFFFF",
+    "ink": "#1E1D24",
+    "muted": "#66626E",
+    "accent": "#E05A47",
+    "accent2": "#2A6F97",
+    "title_font": "Bahnschrift",
+    "body_font": "Segoe UI",
+    "caption_style": "clean_dark_outline",
+    "bed_mood": "curious",
+    "bpm": 100,
+    "earshot_sfx": [
+      {"name": "sfx_swoosh", "want": "a quick paper swoosh"},
+      {"name": "sfx_tap", "want": "a light fingertip tap on wood"},
+      {"name": "sfx_page", "want": "turning a thick book page"}
+    ],
+    "prompt_suffix": "clean flat 2D editorial vector illustration, bold dark ink outlines, matte gouache fills, layered parallax depth, warm muted palette, no text, no watermark"
+  },
+  "3d": {
+    "label": "3D Miniature Diorama / Three.js",
+    "aspect_default": "16:9",
+    "bg": "#131926",
+    "surface": "#1F293D",
+    "ink": "#F8FAFC",
+    "muted": "#94A3B8",
+    "accent": "#F97316",
+    "accent2": "#38BDF8",
+    "title_font": "Bahnschrift",
+    "body_font": "Segoe UI",
+    "caption_style": "clean_dark_outline",
+    "bed_mood": "curious",
+    "bpm": 96,
+    "earshot_sfx": [
+      {"name": "sfx_thud", "want": "a soft low wooden thump"},
+      {"name": "sfx_swoosh", "want": "a gentle camera whoosh"},
+      {"name": "sfx_knock", "want": "a light wooden knock"}
+    ],
+    "prompt_suffix": "tactile stylized miniature 3D diorama scene, soft studio key light and rim light, subtle tilt-shift depth of field, matte clay and painted wood textures, no text, no watermark"
+  },
+  "animated": {
+    "label": "Animated Boiling-Ink Story",
+    "aspect_default": "9:16",
+    "bg": "#EFE6D2",
+    "surface": "#FBF6EA",
+    "ink": "#2B1D16",
+    "muted": "#7A6A5E",
+    "accent": "#B8402F",
+    "accent2": "#F5C842",
+    "title_font": "Georgia",
+    "body_font": "Georgia",
+    "caption_style": "warm_serif_accent",
+    "bed_mood": "hopeful",
+    "bpm": 92,
+    "earshot_sfx": [
+      {"name": "sfx_brush", "want": "a dry brush swipe on paper"},
+      {"name": "sfx_pop", "want": "a gentle cork pop"},
+      {"name": "sfx_knock", "want": "a soft wooden tap"}
+    ],
+    "prompt_suffix": "hand-drawn animated storybook frame, warm off-white paper texture, dark brown ink linework with subtle boil feel, flat muted watercolour fills, no text, no watermark"
+  },
+  "science": {
+    "label": "Science & Deep-Space Schematic",
+    "aspect_default": "16:9",
+    "bg": "#0C0830",
+    "surface": "#17124A",
+    "ink": "#F8FAFC",
+    "muted": "#A5B4FC",
+    "accent": "#22D3EE",
+    "accent2": "#F472B6",
+    "title_font": "Bahnschrift",
+    "body_font": "Segoe UI",
+    "caption_style": "clean_dark_outline",
+    "bed_mood": "curious",
+    "bpm": 98,
+    "earshot_sfx": [
+      {"name": "sfx_shutter", "want": "a soft digital click"},
+      {"name": "sfx_swoosh", "want": "a smooth soft whoosh"},
+      {"name": "sfx_ping", "want": "a gentle glass chime"}
+    ],
+    "prompt_suffix": "clean scientific visualization on deep navy indigo backdrop, soft glowing atmospheric halo, crisp geometric cross-section diagram look, no text labels, no watermarks"
+  },
+  "paper": {
+    "label": "Cut-Paper & Newsprint Collage",
+    "aspect_default": "16:9",
+    "bg": "#E9DFC8",
+    "surface": "#F6F0E1",
+    "ink": "#231F1B",
+    "muted": "#6E6459",
+    "accent": "#B9382C",
+    "accent2": "#355C7D",
+    "title_font": "Georgia",
+    "body_font": "Courier New",
+    "caption_style": "paper_strip",
+    "bed_mood": "curious",
+    "bpm": 94,
+    "earshot_sfx": [
+      {"name": "sfx_paper", "want": "cutting paper with scissors"},
+      {"name": "sfx_page", "want": "a crisp page turn"},
+      {"name": "sfx_fold", "want": "a heavy paper card sliding on a table"}
+    ],
+    "prompt_suffix": "tactile cut-paper collage diorama on aged newsprint and cream cardstock, visible paper fibers and soft deckle shadows, overhead stop-motion tabletop light, no text, no watermark"
+  },
+  "dossier": {
+    "label": "Archival Classified Dossier",
+    "aspect_default": "16:9",
+    "bg": "#1A1410",
+    "surface": "#EFE3C6",
+    "ink": "#1E1915",
+    "muted": "#6D5E4E",
+    "accent": "#B32B24",
+    "accent2": "#C89B3C",
+    "title_font": "Courier New",
+    "body_font": "Courier New",
+    "caption_style": "clean_dark_outline",
+    "bed_mood": "dark",
+    "bpm": 88,
+    "earshot_sfx": [
+      {"name": "sfx_type", "want": "two mechanical typewriter key hits"},
+      {"name": "sfx_drawer", "want": "a wooden desk drawer opening"},
+      {"name": "sfx_stamp", "want": "a firm rubber stamp thump on paper"}
+    ],
+    "prompt_suffix": "authentic archival documentary photograph laid on dark oak desk with warm tungsten lamp glow, aged silver-gelatin print contrast, subtle paper crease, no text overlays, no watermarks"
+  },
+  "inkwash": {
+    "label": "Shui-Mo Ink-Wash + Single Color Accent",
+    "aspect_default": "9:16",
+    "bg": "#EFE9DA",
+    "surface": "#F8F4EA",
+    "ink": "#1F1B18",
+    "muted": "#726B62",
+    "accent": "#008B99",
+    "accent2": "#C8102E",
+    "title_font": "Georgia",
+    "body_font": "Bahnschrift",
+    "caption_style": "ink_dual_font",
+    "bed_mood": "ink",
+    "bpm": 72,
+    "earshot_sfx": [
+      {"name": "sfx_water", "want": "a gentle water droplet plip"},
+      {"name": "sfx_brush", "want": "a soft ink brush stroke on paper"},
+      {"name": "sfx_wind", "want": "a soft quiet breeze through bamboo"}
+    ],
+    "prompt_suffix": "traditional East Asian shui-mo black sumi-e ink-wash painting on textured pale Xuan paper, soft wet ink mist, monochrome except one vivid teal accent object, no text, no watermark"
+  },
+  "atlas": {
+    "label": "Vintage Engraved Atlas",
+    "aspect_default": "16:9",
+    "bg": "#DFD1B4",
+    "surface": "#EFE5CE",
+    "ink": "#292018",
+    "muted": "#786752",
+    "accent": "#8F2D24",
+    "accent2": "#2C5E6B",
+    "title_font": "Georgia",
+    "body_font": "Georgia",
+    "caption_style": "clean_dark_outline",
+    "bed_mood": "hopeful",
+    "bpm": 86,
+    "earshot_sfx": [
+      {"name": "sfx_page", "want": "turning a book page"},
+      {"name": "sfx_tick", "want": "a wooden clock ticking"},
+      {"name": "sfx_pen", "want": "a pen click"}
+    ],
+    "prompt_suffix": "19th-century copperplate engraved cartographic atlas style, warm tea-stained parchment, delicate hachured mountain topography, muted indigo sea wash, no modern text, no watermark"
+  },
+  "maps": {
+    "label": "Modern Geopolitical & Tactical Maps",
+    "aspect_default": "16:9",
+    "bg": "#0D1520",
+    "surface": "#162232",
+    "ink": "#F1F5F9",
+    "muted": "#94A3B8",
+    "accent": "#EF4444",
+    "accent2": "#38BDF8",
+    "title_font": "Bahnschrift",
+    "body_font": "Segoe UI",
+    "caption_style": "clean_dark_outline",
+    "bed_mood": "dark",
+    "bpm": 96,
+    "earshot_sfx": [
+      {"name": "sfx_ping", "want": "a clean radar sonar ping"},
+      {"name": "sfx_swoosh", "want": "a brisk map pan swoosh"},
+      {"name": "sfx_tick", "want": "a crisp tactical switch click"}
+    ],
+    "prompt_suffix": "high-contrast dark relief satellite terrain visualization with subtle grid coordinates, clean geopolitical documentary aesthetic, sharp mountain shadows, no text overlays, no watermarks"
+  },
+  "finance": {
+    "label": "Editorial Finance & Economics",
+    "aspect_default": "16:9",
+    "bg": "#0F1419",
+    "surface": "#1A212B",
+    "ink": "#F8FAFC",
+    "muted": "#94A3B8",
+    "accent": "#10B981",
+    "accent2": "#F43F5E",
+    "title_font": "Georgia",
+    "body_font": "Bahnschrift",
+    "caption_style": "clean_dark_outline",
+    "bed_mood": "curious",
+    "bpm": 102,
+    "earshot_sfx": [
+      {"name": "sfx_shutter", "want": "a crisp modern camera shutter"},
+      {"name": "sfx_key", "want": "a soft mechanical keyboard tap"},
+      {"name": "sfx_coin", "want": "a subtle metallic coin clink"}
+    ],
+    "prompt_suffix": "editorial financial journalism realism, cool architectural glass and trading floor shadows, crisp shallow depth of field, muted slate and emerald tones, no text, no watermark"
+  },
+  "historical": {
+    "label": "Museum Chronicle & Archival Plates",
+    "aspect_default": "16:9",
+    "bg": "#181411",
+    "surface": "#E6DBC4",
+    "ink": "#F5EFE4",
+    "muted": "#B8AA95",
+    "accent": "#B57E38",
+    "accent2": "#8C2F28",
+    "title_font": "Georgia",
+    "body_font": "Georgia",
+    "caption_style": "clean_dark_outline",
+    "bed_mood": "hopeful",
+    "bpm": 80,
+    "earshot_sfx": [
+      {"name": "sfx_page", "want": "slowly turning a heavy archive book page"},
+      {"name": "sfx_clock", "want": "a quiet grandfather clock tick"},
+      {"name": "sfx_wood", "want": "a soft wooden chair creak"}
+    ],
+    "prompt_suffix": "authentic historical documentary archival reconstruction, overcast natural daylight, period-accurate clothing and stone architecture, subtle sepia plate tone, no text overlays, no watermarks"
+  },
+  "mystery": {
+    "label": "Declassified Mystery / Analog Incident",
+    "aspect_default": "16:9",
+    "bg": "#0B0D10",
+    "surface": "#151921",
+    "ink": "#E8ECEF",
+    "muted": "#8B95A1",
+    "accent": "#F59E0B",
+    "accent2": "#38BDF8",
+    "title_font": "Courier New",
+    "body_font": "Courier New",
+    "caption_style": "clean_dark_outline",
+    "bed_mood": "dark",
+    "bpm": 78,
+    "earshot_sfx": [
+      {"name": "sfx_tape", "want": "a cassette tape deck click"},
+      {"name": "sfx_static", "want": "a brief quiet radio static burst"},
+      {"name": "sfx_door", "want": "a distant heavy door latch"}
+    ],
+    "prompt_suffix": "eerie 1970s analog incident documentary realism, sodium streetlamp fog, muted amber highlights, subtle vintage lens vignette, no text overlays, no watermarks"
+  }
+}
